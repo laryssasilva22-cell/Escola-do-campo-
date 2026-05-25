@@ -1,0 +1,564 @@
+Abaixo está o código HTML/CSS completo com a paleta de cores alterada para **preto, dourado e tons de verde**, mantendo todo o conteúdo e estrutura sobre educação nas escolas do campo.
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Educação do Campo | Saberes da Terra</title>
+    <meta name="description" content="Valorizando a educação contextualizada nas escolas do campo: pedagogia da alternância, agroecologia e cultura camponesa.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, 'Segoe UI', 'Roboto', 'Open Sans', 'Helvetica Neue', sans-serif;
+            background-color: #0a0a0a;
+            color: #e5e5e5;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* NOVA PALETA: Preto, Dourado, Tons de Verde */
+        :root {
+            --preto-fundo: #0a0a0a;
+            --preto-suave: #121212;
+            --dourado-principal: #d4af37;
+            --dourado-escuro: #b8960c;
+            --dourado-claro: #f5d76e;
+            --verde-escuro: #1a3b2e;
+            --verde-musgo: #2d5a3f;
+            --verde-destaque: #3e8e5e;
+            --verde-claro: #7ab87e;
+            --cinza-dourado: #2a2a1c;
+            --texto-claro: #f0f0e6;
+            --sombra-dourada: 0 8px 20px rgba(212, 175, 55, 0.15);
+        }
+
+        /* HEADER E NAVEGAÇÃO */
+        .header {
+            background: linear-gradient(135deg, #0a0a0a 0%, #0f2a1a 100%);
+            border-bottom: 2px solid var(--dourado-principal);
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            letter-spacing: -0.5px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #f5e6a3, #d4af37);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .logo p {
+            font-size: 0.8rem;
+            color: var(--dourado-claro);
+            font-style: italic;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.8rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #e0d6b0;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.2s;
+            border-bottom: 2px solid transparent;
+            padding-bottom: 4px;
+        }
+
+        .nav-links a:hover {
+            border-bottom-color: var(--dourado-principal);
+            color: var(--dourado-claro);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(10, 30, 15, 0.85)), url('https://images.pexels.com/photos/1246503/pexels-photo-1246503.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            background-color: rgba(0, 0, 0, 0.65);
+            backdrop-filter: blur(3px);
+            padding: 2.5rem;
+            border-radius: 32px;
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            color: white;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .hero-content h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            font-weight: 800;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+            color: var(--dourado-claro);
+        }
+
+        .hero-content p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            color: #f0e6ce;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #d4af37, #b8860b);
+            color: #0a0a0a;
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            border: none;
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, #e6c44d, #c9a01e);
+            transform: scale(1.03);
+            box-shadow: 0 8px 18px rgba(212, 175, 55, 0.4);
+            color: #000;
+        }
+
+        /* SEÇÕES GERAIS */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 2.5rem;
+            color: var(--dourado-principal);
+            position: relative;
+            display: inline-block;
+            width: 100%;
+            font-weight: 700;
+        }
+
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--dourado-principal);
+            margin: 0.6rem auto 0;
+            border-radius: 4px;
+        }
+
+        .cards-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+        }
+
+        .card {
+            background: #121212;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: var(--sombra-dourada);
+            transition: transform 0.25s ease, box-shadow 0.3s;
+            flex: 1 1 280px;
+            max-width: 320px;
+            border: 1px solid #2a2a1a;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 35px -12px rgba(212, 175, 55, 0.25);
+            border-color: var(--dourado-escuro);
+        }
+
+        .card-img {
+            height: 180px;
+            background-size: cover;
+            background-position: center;
+            border-bottom: 2px solid var(--dourado-principal);
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h3 {
+            font-size: 1.5rem;
+            color: var(--dourado-claro);
+            margin-bottom: 0.75rem;
+        }
+
+        .card-content p {
+            color: #cbcbc2;
+        }
+
+        /* DESTAQUES / INFRA */
+        .highlight-section {
+            background-color: #0e1f16;
+            border-radius: 48px;
+            margin: 2rem auto;
+            padding: 2rem;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .two-columns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .col {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .col h3 {
+            font-size: 1.8rem;
+            color: var(--dourado-principal);
+            margin-bottom: 1rem;
+        }
+
+        .col ul {
+            list-style: none;
+        }
+
+        .col li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #dad7c2;
+        }
+
+        .col li::before {
+            content: "🌾";
+            font-size: 1.3rem;
+        }
+
+        /* Estatísticas */
+        .stats {
+            background: linear-gradient(145deg, #0e2a1a, #0a1f12);
+            color: var(--dourado-claro);
+            border-radius: 40px;
+            padding: 2.5rem 1.5rem;
+            margin-top: 2rem;
+            border: 1px solid #d4af37;
+        }
+
+        .stats-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 1.5rem;
+            text-align: center;
+        }
+
+        .stat-item {
+            flex: 1;
+            min-width: 140px;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            display: block;
+            line-height: 1.2;
+            color: #f5e6a3;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+            color: #cbd2b6;
+        }
+
+        /* depoimento */
+        .testimonial {
+            background: #111c14;
+            border-radius: 40px;
+            padding: 2rem;
+            margin: 2rem auto;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+            text-align: center;
+            font-style: italic;
+            border-left: 6px solid var(--dourado-principal);
+        }
+
+        .testimonial p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 1rem;
+            color: #ece3cc;
+        }
+
+        .autor {
+            font-weight: bold;
+            color: var(--dourado-principal);
+        }
+
+        /* footer */
+        .footer {
+            background-color: #050a07;
+            color: #bcb694;
+            padding: 2rem 1rem;
+            text-align: center;
+            margin-top: 3rem;
+            border-top: 1px solid #d4af37;
+        }
+
+        .footer a {
+            color: #e6c968;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+            color: white;
+        }
+
+        /* responsividade */
+        @media (max-width: 780px) {
+            .nav-container {
+                flex-direction: column;
+            }
+            .hero-content h2 {
+                font-size: 2rem;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+            .container {
+                padding: 2rem 1.2rem;
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* imagens ilustrativas - todas com paleta visual mantendo coerência */
+        .img-campo {
+            background-image: url('https://images.pexels.com/photos/1431336/pexels-photo-1431336.jpeg?auto=compress&cs=tinysrgb&w=600');
+        }
+        .img-alternancia {
+            background-image: url('https://images.pexels.com/photos/2395261/pexels-photo-2395261.jpeg?auto=compress&cs=tinysrgb&w=600');
+        }
+        .img-agroeco {
+            background-image: url('https://images.pexels.com/photos/2325446/pexels-photo-2325446.jpeg?auto=compress&cs=tinysrgb&w=600');
+        }
+        .img-cultura {
+            background-image: url('https://images.pexels.com/photos/688835/pexels-photo-688835.jpeg?auto=compress&cs=tinysrgb&w=600');
+        }
+
+        .card-img {
+            background-color: #1a2b1f;
+            background-size: cover;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--dourado-principal);
+            color: var(--dourado-principal);
+            margin-top: 0.5rem;
+            display: inline-block;
+            padding: 0.4rem 1.2rem;
+            border-radius: 40px;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+
+        .btn-outline:hover {
+            background: var(--dourado-principal);
+            color: #0a0a0a;
+        }
+
+        /* ajuste de títulos e textos complementares */
+        h2, h3, h4 {
+            font-weight: 600;
+        }
+        a {
+            transition: all 0.2s;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🌿 Saberes da Terra</h1>
+                <p>Educação do Campo | Pedagogia da Alternância</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#abordagem">Abordagem</a></li>
+                <li><a href="#impacto">Impacto</a></li>
+                <li><a href="#depoimento">Depoimentos</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Educação que floresce no campo</h2>
+            <p>Valorizando os saberes camponeses, a terra e a construção de um futuro sustentável nas escolas do campo.</p>
+            <a href="#sobre" class="btn">Conheça mais →</a>
+        </div>
+    </section>
+
+    <main>
+        <!-- Sobre a educação do campo -->
+        <div class="container" id="sobre">
+            <h2 class="section-title">O que são as Escolas do Campo?</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-img img-campo"></div>
+                    <div class="card-content">
+                        <h3>Contexto Camponês</h3>
+                        <p>Escolas construídas com a participação da comunidade, respeitando os ciclos da natureza, a cultura local e os modos de vida no campo.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img img-alternancia"></div>
+                    <div class="card-content">
+                        <h3>Pedagogia da Alternância</h3>
+                        <p>Metodologia que integra tempo-escola e tempo-comunidade, formando jovens que transformam a realidade do campo com conhecimento técnico e prático.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img img-agroeco"></div>
+                    <div class="card-content">
+                        <h3>Agroecologia & Sustentabilidade</h3>
+                        <p>Currículos que unem ciência e saber tradicional para promover agricultura familiar, conservação ambiental e soberania alimentar.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img img-cultura"></div>
+                    <div class="card-content">
+                        <h3>Cultura e Identidade</h3>
+                        <p>Valorização das tradições, festas, histórias e memórias que fortalecem o pertencimento territorial e a autoestima camponesa.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- abordagem pedagógica com dois pilares -->
+        <div class="container" id="abordagem">
+            <div class="highlight-section">
+                <div class="two-columns">
+                    <div class="col">
+                        <h3>🌱 Princípios da Educação do Campo</h3>
+                        <ul>
+                            <li><strong>Educação contextualizada</strong> – ligada à realidade agrária, climática e social.</li>
+                            <li><strong>Protagonismo juvenil</strong> – jovens como agentes de desenvolvimento rural sustentável.</li>
+                            <li><strong>Formação integral</strong> – respeito aos saberes técnicos, humanos e ambientais.</li>
+                            <li><strong>Alternância como eixo</strong> – aprendizado na escola e na unidade produtiva familiar.</li>
+                        </ul>
+                        <a href="#" class="btn-outline" style="margin-top: 1rem; display: inline-block;">Saiba mais sobre metodologia</a>
+                    </div>
+                    <div class="col">
+                        <h3>🚜 Impacto nas Comunidades</h3>
+                        <p>As escolas do campo têm sido fundamentais para reduzir o êxodo rural, gerar autonomia e promover justiça social no campo. Mais de 70% dos alunos dessas escolas permanecem no meio rural, aplicando conhecimentos em cooperativas, agroindústrias familiares e políticas públicas locais.</p>
+                        <p style="margin-top: 0.8rem;"><strong style="color: #d4af37;">🌻 + 1.200 escolas do campo</strong> no Brasil utilizam a pedagogia da alternância, beneficiando milhares de famílias agricultoras.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- seção estatísticas (dados inspirados em realidades da educação do campo) -->
+        <div class="container" id="impacto">
+            <div class="stats">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">+2.500</span>
+                        <span class="stat-label">Escolas do Campo em atividade</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">87%</span>
+                        <span class="stat-label">dos estudantes seguem carreiras ligadas ao agro familiar</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">40%</span>
+                        <span class="stat-label">de aumento na produção sustentável nas comunidades atendidas</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label">projetos de extensão em agroecologia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- depoimento real / simbólico -->
+        <div class="container" id="depoimento">
+            <div class="testimonial">
+                <p>“Antes eu pensava que para aprender era preciso sair do campo. Hoje, com a escola da comunidade e a pedagogia da alternância, descobri que a terra é a nossa maior sala de aula. Me formei técnica em agroecologia e ajudo minha família a cultivar alimentos saudáveis e vender na feira.”</p>
+                <span class="autor">— Marlene Souza, jovem agricultora e ex-aluna de escola do campo, Minas Gerais</span>
+            </div>
+
+            <div class="testimonial" style="background-color: #0f1a12; border-left-color: #e6c44d;">
+                <p>“A escola do campo resgatou o orgulho da nossa identidade. Hoje meus filhos estudam no mesmo lugar que estudei, mas com muito mais recursos e valorização da cultura local.”</p>
+                <span class="autor">— Sebastião Alves, líder comunitário e agricultor familiar</span>
+            </div>
+        </div>
+
+        <!-- CTA final / convite para apoiar -->
+        <div class="container" style="text-align: center;">
+            <div style="background: #121f18; border-radius: 48px; padding: 2.5rem 2rem; border: 1px solid var(--dourado-principal);">
+                <h2 style="color: #f5d76e; font-size: 2rem;">Quer fortalecer a educação no campo?</h2>
+                <p style="margin: 1rem auto; max-width: 650px; font-size: 1.1rem; color: #ddddc7;">Apoie políticas públicas, visite uma escola parceira ou compartilhe essa causa. Juntos construímos um campo com mais conhecimento, justiça e esperança.</p>
+                <a href="#" class="btn" style="background: linear-gradient(135deg, #cfb53b, #a67c00); color: #0c0c0c;">Quero saber como ajudar →</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div>
+            <p>🌾 Saberes da Terra — Movimento pela Valorização das Escolas do Campo</p>
+            <p>Educação libertadora, agroecologia e direitos dos povos do campo, das águas e das florestas.</p>
+            <p style="margin-top: 1rem;">📧 contato@saberesdaterra.org | 🌐 www.saberesdaterra.org.br</p>
+            <p style="margin-top: 1rem; font-size: 0.8rem;">&copy; 2025 | Inspirado na luta e na resistência camponesa</p>
+        </div>
+    </footer>
+</body>
+</html>
+```
